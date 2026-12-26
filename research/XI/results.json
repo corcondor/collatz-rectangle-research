@@ -1,0 +1,167 @@
+{
+  "boundary": {
+    "p": "2/3",
+    "critical": 0.021442147857,
+    "lower_integer_margin": 121728039546242915938501042411197258432931,
+    "upper_integer_margin": 25191233797866452294221617288770376677557
+  },
+  "arithmetic": {
+    "decoded": 35840,
+    "full_quotient": 35840
+  },
+  "first_passage": {
+    "intervals": 14859,
+    "crossings": 3985,
+    "paired": 517,
+    "seed27": [
+      {
+        "q": 2,
+        "r": 2,
+        "M": 36,
+        "t": 1,
+        "y": 41,
+        "z": 5,
+        "previous": null,
+        "delta": "0",
+        "distinct_digits": []
+      },
+      {
+        "q": 2,
+        "r": 5,
+        "M": 288,
+        "t": 17,
+        "y": 350,
+        "z": 62,
+        "previous": 2,
+        "delta": "1/9",
+        "distinct_digits": [
+          [
+            0,
+            1,
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "q": 3,
+        "r": 4,
+        "M": 432,
+        "t": 21,
+        "y": 593,
+        "z": 161,
+        "previous": 7,
+        "delta": "1/11",
+        "distinct_digits": [
+          [
+            0,
+            1,
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "q": 4,
+        "r": 4,
+        "M": 1296,
+        "t": 37,
+        "y": 1619,
+        "z": 323,
+        "previous": null,
+        "delta": "0",
+        "distinct_digits": []
+      }
+    ]
+  },
+  "independent": {
+    "length": 12,
+    "words": 4096,
+    "settings": [
+      {
+        "q": 1,
+        "r": 1,
+        "n": 6,
+        "success": "5825/531441",
+        "bound": "64/729"
+      },
+      {
+        "q": 2,
+        "r": 2,
+        "n": 5,
+        "success": "8279/531441",
+        "bound": "32/243"
+      },
+      {
+        "q": 2,
+        "r": 3,
+        "n": 4,
+        "success": "21929/531441",
+        "bound": "16/81"
+      },
+      {
+        "q": 3,
+        "r": 1,
+        "n": 6,
+        "success": "1075/177147",
+        "bound": "64/729"
+      }
+    ]
+  },
+  "finite_example": {
+    "N": 4096,
+    "ones": 2729,
+    "input_bits": 4096,
+    "scores": [
+      {
+        "divisor": 46,
+        "d": 89,
+        "table": [
+          [
+            347,
+            687
+          ],
+          [
+            302,
+            623
+          ]
+        ],
+        "errors": 989,
+        "n": 1959,
+        "purity": 0.999953366
+      },
+      {
+        "divisor": 47,
+        "d": 87,
+        "table": [
+          [
+            307,
+            618
+          ],
+          [
+            343,
+            693
+          ]
+        ],
+        "errors": 961,
+        "n": 1961,
+        "purity": 0.99999963
+      }
+    ]
+  },
+  "overlap": {
+    "all_states": 335916,
+    "admissible": 60650,
+    "difference_paths": {
+      "0000": 41730,
+      "4000": 14514,
+      "2400": 4406
+    },
+    "segments": {
+      "92": 65,
+      "89": 65,
+      "94": 65,
+      "91": 65
+    }
+  }
+}
